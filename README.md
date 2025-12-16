@@ -8,7 +8,7 @@
 
 ### Education
 - Sookmyung Women's University, B.S. in Computer Science (2020.02 ~ 2025.02)
-- Samsung Software Academy for Youth (SSAFY) (2025.01-2025.03)
+- Samsung Software Academy for Youth (SSAFY) (2025.01-2025.07)
 - 42Seoul (2023.01-2024.11)
 
 ### Certifications
